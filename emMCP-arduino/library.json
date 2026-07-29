@@ -1,0 +1,16 @@
+{
+  "name": "emMCP",
+  "version": "1.0.0",
+  "description": "Embedded MCP protocol library for AI-Thinker UART-MCP modules on Arduino",
+  "keywords": ["mcp", "ai", "uart", "ai-thinker", "communication"],
+  "authors": [
+    { "name": "Ai-Thinker", "url": "https://www.ai-thinker.com" }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ai-Thinker-Open/emMCP.git"
+  },
+  "license": "MIT",
+  "frameworks": ["arduino"],
+  "platforms": ["espressif32", "ststm32", "atmelavr", "atmelsam"]
+}

@@ -1,0 +1,46 @@
+#######################################
+# Syntax Coloring Map for emMCP
+#######################################
+
+# Datatypes (KEYWORD1)
+EmMCP	KEYWORD1
+EmMCPEvent	KEYWORD1
+EmMCPPropType	KEYWORD1
+
+# Constants (LITERAL2)
+EMMCP_OK	LITERAL2
+EMMCP_ERROR	LITERAL2
+EmMCPEvent_None	LITERAL2
+EmMCPEvent_CmdOk	LITERAL2
+EmMCPEvent_CmdError	LITERAL2
+EmMCPEvent_AiStart	LITERAL2
+EmMCPEvent_AiWake	LITERAL2
+EmMCPEvent_AiSleep	LITERAL2
+EmMCPEvent_AiWifiConnected	LITERAL2
+EmMCPEvent_AiMcpCmd	LITERAL2
+EmMCPEvent_AiMcpText	LITERAL2
+EmMCPEvent_AiMcpCheck	LITERAL2
+EmMCPPropType_Boolean	LITERAL2
+EmMCPPropType_Number	LITERAL2
+EmMCPPropType_String	LITERAL2
+
+# Methods (KEYWORD2)
+begin	KEYWORD2
+loop	KEYWORD2
+addTool	KEYWORD2
+addProperty	KEYWORD2
+onSet	KEYWORD2
+onCheck	KEYWORD2
+onEvent	KEYWORD2
+registerTools	KEYWORD2
+respond	KEYWORD2
+respondOk	KEYWORD2
+respondError	KEYWORD2
+getParam	KEYWORD2
+getParamBool	KEYWORD2
+getParamInt	KEYWORD2
+getParamString	KEYWORD2
+setBaudrate	KEYWORD2
+wakeUp	KEYWORD2
+setVolume	KEYWORD2
+checkVolume	KEYWORD2
